@@ -1,0 +1,56 @@
+# ── OS ──────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Editors ─────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── Env / secrets ───────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Backends : Go ───────────────────────────────────────────────
+backend/bin/
+backend/tmp/
+backend/coverage.out
+backend/*.test
+backend/*.out
+
+# ── Backends : uploads (generated) ──────────────────────────────
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ── Frontend : Flutter / Dart ──────────────────────────────────
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/.pub-cache/
+frontend/.pub/
+# pubspec.lock is COMMITTED for applications (we want reproducible builds)
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/ios/Flutter/Flutter.framework
+frontend/ios/Flutter/Flutter.podspec
+frontend/macos/Pods/
+frontend/macos/Flutter/ephemeral/
+frontend/linux/flutter/
+frontend/windows/flutter/
+frontend/.metadata
+frontend/coverage/
+
+# ── Docker / Postgres volume ───────────────────────────────────
+.docker-data/
+
+# ── Node (used by some Flutter web tooling) ────────────────────
+node_modules/
